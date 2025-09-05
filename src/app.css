@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-background: #FFFFFF; /* Blanc pur pour un maximum de clarté */
+    --color-text: #2d3748;      /* Un gris-noir très foncé pour le texte */
+    --color-primary: #F56565;    /* Un rouge-orangé vif et moderne */
+    --color-muted: #A0AEC0;     /* Un gris moyen pour les textes secondaires */
+    --color-border: #E2E8F0;    /* Une couleur de bordure très claire */
+    --font-sans: 'Inter', sans-serif;
+  }
+  
+  html, body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+  }
+}
